@@ -52,13 +52,13 @@ namespace updater.software
         public override AvailableSoftware knownInfo()
         {
             var installer = new InstallInfoExe(
-                "https://github.com/ShareX/ShareX/releases/download/v22.4.0/ShareX-22.4.0-setup-x64.exe",
+                "https://github.com/ShareX/ShareX/releases/download/v22.5.0/ShareX-22.5.0-setup-x64.exe",
                 HashAlgorithm.SHA256,
-                "5FAC6EE58600976586D706F164B0F8A992FFF7679BF2724A1F678C4A63894A8E",
+                "0AC699FDE6D29C53EC135864509A7B802FA2E9004484F34165095E5A744D4C0F",
                 Signature.None,
                 "/SP- /VERYSILENT /NORESTART /UPDATE /NORUN");
             return new AvailableSoftware("ShareX",
-                "22.4.0",
+                "22.5.0",
                 "^ShareX$",
                 "^ShareX$",
                 installer,
