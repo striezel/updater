@@ -66,16 +66,16 @@ namespace updater.software
         public override AvailableSoftware knownInfo()
         {
             var signature = new Signature(publisherX509, certificateExpiration);
-            const string version = "8.0.512.9";
+            const string version = "8.0.514.1";
             return new AvailableSoftware("Eclipse Temurin JDK 8 with Hotspot",
                 version,
                 null,
                 "^(Eclipse Temurin JDK [a-z]+ Hotspot 8u[0-9]+\\-b[0-9]+ \\(x64\\)|AdoptOpenJDK JDK [a-z]+ Hotspot 8u[0-9]+\\-b[0-9]+ \\(x64\\))$",
                 null,
                 new InstallInfoMsiNoLocation(
-                    "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u512-b09/OpenJDK8U-jdk_x64_windows_hotspot_8u512b09.msi",
+                    "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_x64_windows_hotspot_8u514b01.msi",
                     HashAlgorithm.SHA256,
-                    "77a730e65149c4cc426209672c7bd1b996ba6423e04c563c381ba083278cf165",
+                    "6ac94e5559cda472e867800a18d56afbfb24d9f1220bed1d16bafe1849fa25ca",
                     signature,
                     "INSTALLLEVEL=3 /qn /norestart")
                 );
