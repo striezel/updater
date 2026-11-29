@@ -4,7 +4,7 @@ _(Note: This changelog focuses on the major changes between the different
 versions. Therefore, it may not contain all changes. Especially smaller fixes or
 improvements may be omitted.)_
 
-## Next Version
+## Version 2026.11.29.0
 
 This release only contains changes "under the hood". None of them are directly
 visible to users.
