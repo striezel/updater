@@ -4,6 +4,11 @@ _(Note: This changelog focuses on the major changes between the different
 versions. Therefore, it may not contain all changes. Especially smaller fixes or
 improvements may be omitted.)_
 
+## Next Version
+
+This release only contains changes "under the hood". None of them are directly
+visible to users.
+
 ## Version 2026.10.31.0
 
 __[breaking change]__
@@ -38,7 +43,7 @@ __[breaking change]__
 
 * Node.js updates will now track Node.js 24.x, because Node.js 24.x is the
   current active Long Term Support (LTS) release line.
-  
+
   Furthermore, Node.js 24 no longer provides 32-bit binaries for its releases.
   So if you still use a 32-bit version of Node.js 22, consider switching to the
   64-bit version to get newer updates. If it's running on a 64-bit operating
