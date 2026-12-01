@@ -53,7 +53,7 @@ namespace updater.software
         /// <summary>
         /// expiration date of certificate
         /// </summary>
-        private static readonly DateTime certificateExpiration = new(2026, 11, 12, 21, 6, 54, DateTimeKind.Utc);
+        private static readonly DateTime certificateExpiration = new(2026, 12, 1, 21, 2, 12, DateTimeKind.Utc);
 
 
         /// <summary>
@@ -70,12 +70,12 @@ namespace updater.software
                 return Last32BitBuild();
             }
 
-            const string version = "26.13.1";
+            const string version = "26.14.0";
             var signature = new Signature(publisherX509, certificateExpiration);
             var installer = new InstallInfoMsi(
                 "https://nodejs.org/download/release/v" + version + "/node-v" + version + "-x64.msi",
                 HashAlgorithm.SHA256,
-                "0398ced8446e119478c724d1aa37c5afd6aa1a76fceab12787eb9714c5ed8b45",
+                "15733229f9d24a1f152926ec7fe0ecde91060df53f260eef24ddcb24767237c5",
                 signature,
                 "/qn /norestart");
             return new AvailableSoftware(
