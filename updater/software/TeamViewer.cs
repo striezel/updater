@@ -66,7 +66,7 @@ namespace updater.software
         {
             var signature = new Signature(publisherX509, certificateExpiration);
             return new AvailableSoftware("TeamViewer",
-                "15.83.7",
+                "15.84.6",
                 "^TeamViewer$",
                 "^TeamViewer$",
                 new InstallInfoExe(
