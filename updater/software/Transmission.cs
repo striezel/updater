@@ -65,19 +65,19 @@ namespace updater.software
         {
             var signature = new Signature(publisherX509, certificateExpiration);
             return new AvailableSoftware("Transmission",
-                "4.1.4",
+                "4.1.5",
                 "^Transmission [0-9]+\\.[0-9]+(\\.[0-9]+)? \\([0-9a-f]+\\)$",
                 "^Transmission [0-9]+\\.[0-9]+(\\.[0-9]+)? \\([0-9a-f]+\\) \\(x64\\)$",
                 new InstallInfoMsi(
-                    "https://github.com/transmission/transmission/releases/download/4.1.4/transmission-4.1.4-x86.msi",
+                    "https://github.com/transmission/transmission/releases/download/4.1.5/transmission-4.1.5-x86.msi",
                     HashAlgorithm.SHA256,
-                    "6721e8c8bc33e59e34bf6d2fd8abd608a2af826a4c96d4f02cf86542d582fbed",
+                    "d4106da997cfb9b1bd9e0976c48123bdb59eff1020bc6cbd3a55bf84325553e2",
                     signature,
                     "/qn /norestart"),
                 new InstallInfoMsi(
-                    "https://github.com/transmission/transmission/releases/download/4.1.4/transmission-4.1.4-x64.msi",
+                    "https://github.com/transmission/transmission/releases/download/4.1.5/transmission-4.1.5-x64.msi",
                     HashAlgorithm.SHA256,
-                    "cf51e5772f39a3ead3c8f763b689399b9b4b8b016a4c0ca68ab5d6c634be2e1c",
+                    "207d227441a3a2109b9ab8497465a356aaea24a2dda59774165f30995176ae29",
                     signature,
                     "/qn /norestart")
                     );
