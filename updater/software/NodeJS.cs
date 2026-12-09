@@ -53,7 +53,7 @@ namespace updater.software
         /// <summary>
         /// expiration date of certificate
         /// </summary>
-        private static readonly DateTime certificateExpiration = new(2026, 12, 1, 21, 2, 12, DateTimeKind.Utc);
+        private static readonly DateTime certificateExpiration = new(2026, 12, 8, 21, 15, 49, DateTimeKind.Utc);
 
 
         /// <summary>
@@ -70,12 +70,12 @@ namespace updater.software
                 return Last32BitBuild();
             }
 
-            const string version = "26.14.0";
+            const string version = "26.15.0";
             var signature = new Signature(publisherX509, certificateExpiration);
             var installer = new InstallInfoMsi(
                 "https://nodejs.org/download/release/v" + version + "/node-v" + version + "-x64.msi",
                 HashAlgorithm.SHA256,
-                "15733229f9d24a1f152926ec7fe0ecde91060df53f260eef24ddcb24767237c5",
+                "602cbdabc96eee5791ce5240c335d93932787ce746d35a48016ac16ddd734ca4",
                 signature,
                 "/qn /norestart");
             return new AvailableSoftware(
@@ -95,10 +95,10 @@ namespace updater.software
         /// details about the software.</returns>
         public static AvailableSoftware Last32BitBuild()
         {
-            const string version = "22.23.5";
+            const string version = "22.24.0";
             var signature = new Signature(
                 "CN=OpenJS Foundation, O=OpenJS Foundation, L=San Francisco, S=California, C=US",
-                new(2026, 11, 12, 21, 06, 54, DateTimeKind.Utc));
+                new(2026, 12, 10, 21, 21, 27, DateTimeKind.Utc));
             return new AvailableSoftware(
                 "Node.js",
                 version,
@@ -107,13 +107,13 @@ namespace updater.software
                 new InstallInfoMsi(
                     "https://nodejs.org/download/release/v" + version + "/node-v" + version + "-x86.msi",
                     HashAlgorithm.SHA256,
-                    "0118588f943cd620c66a688edca3d33231feeae2d0ae391cff0ef00e44d522e2",
+                    "94db6955703c4764be05afb6a7d5bae1a283b0fe45c61a7492c8a639f779e80f",
                     signature,
                     "/qn /norestart"),
                 new InstallInfoMsi(
                     "https://nodejs.org/download/release/v" + version + "/node-v" + version + "-x64.msi",
                     HashAlgorithm.SHA256,
-                    "963a110509eca7e0d6cc009095ccb4117e26d59287876a056b79293ae3fef238",
+                    "ae552acceba3ea52df6bfd8be366d25acda0e50f18eebedb3e391dd374bafae7",
                     signature,
                     "/qn /norestart")
                     );
