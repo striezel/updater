@@ -66,19 +66,19 @@ namespace updater.software
             const string silentOptions = "/silent /norestart /launchopera 0 /setdefaultbrowser 0 /enable-stats 0 /enable-installer-stats 0 /pintotaskbar 0 /pin-additional-shortcuts 0 /allusers";
             var signature = new Signature(publisherX509, certificateExpiration);
             return new AvailableSoftware("Opera GX",
-                "142.0.6098.35",
+                "142.0.6098.36",
                 "^Opera GX Stable [0-9]+\\.[0-9]+\\.[0-9]+\\.[0-9]+$",
                 "^Opera GX Stable [0-9]+\\.[0-9]+\\.[0-9]+\\.[0-9]+$",
                 new InstallInfoExe(
-                    "https://get.geo.opera.com/pub/opera_gx/142.0.6098.35/win/Opera_GX_142.0.6098.35_Setup.exe",
+                    "https://get.geo.opera.com/pub/opera_gx/142.0.6098.36/win/Opera_GX_142.0.6098.36_Setup.exe",
                     HashAlgorithm.SHA256,
-                    "0a394430ee5a69c2cc18e5be45da20b76f329f8cea496d2c9a2fd29a3c28d2e3",
+                    "f45e04dff1b60152b55709ca9bb424e6a9a1d63211a3b547654fb323e464f285",
                     signature,
                     silentOptions),
                 new InstallInfoExe(
-                    "https://get.geo.opera.com/pub/opera_gx/142.0.6098.35/win/Opera_GX_142.0.6098.35_Setup_x64.exe",
+                    "https://get.geo.opera.com/pub/opera_gx/142.0.6098.36/win/Opera_GX_142.0.6098.36_Setup_x64.exe",
                     HashAlgorithm.SHA256,
-                    "2314728d9e618180aee12e9bb509c6775fb38a66a4a382c74ffa609c8678a89e",
+                    "a16531df838ecf3390b5f6d470dafd0a9491d20e8f975a4578217fd07eaf1945",
                     signature,
                     silentOptions)
                     );
