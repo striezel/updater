@@ -56,13 +56,13 @@ namespace updater.software
         public override AvailableSoftware knownInfo()
         {
             var installer = new InstallInfoExe(
-                "https://dl.librewolf.net/librewolf/162.0-1/librewolf-162.0-1-windows-x86_64-setup.exe",
+                "https://dl.librewolf.net/librewolf/162.0.1-1/librewolf-162.0.1-1-windows-x86_64-setup.exe",
                 HashAlgorithm.SHA256,
-                "575c1c1fef1b6494fe093f7754f1e64d4cedd4bd6d62eee455620132a74b03a8",
+                "dac7d0b6aab3e92c1dd3e7b4136aebce72798d3d7e4464b74107c19d737c91df",
                 Signature.None,
                 "/S");
             return new AvailableSoftware("LibreWolf",
-                "162.0-1",
+                "162.0.1-1",
                 "^LibreWolf$",
                 "^LibreWolf$",
                 installer,
