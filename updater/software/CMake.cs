@@ -65,7 +65,7 @@ namespace updater.software
         public override AvailableSoftware knownInfo()
         {
             var signature = new Signature(publisherX509, certificateExpiration);
-            const string version = "4.5.1";
+            const string version = "4.5.2";
             return new AvailableSoftware("CMake",
                 version,
                 "^CMake$",
@@ -73,13 +73,13 @@ namespace updater.software
                 new InstallInfoMsi(
                     "https://github.com/Kitware/CMake/releases/download/v" + version + "/cmake-" + version + "-windows-i386.msi",
                     HashAlgorithm.SHA256,
-                    "60437068603a4f45fd2b8871e4539fa578f971fb11078b6856b4c782fe33fed2",
+                    "2c3d4fafb1fb1a9abc7eb7f31da4be833227eb8f29fbc01cc357052db76c0073",
                     signature,
                     "/qn /norestart"),
                 new InstallInfoMsi(
                     "https://github.com/Kitware/CMake/releases/download/v" + version + "/cmake-" + version + "-windows-x86_64.msi",
                     HashAlgorithm.SHA256,
-                    "0041a25845bc8c399b42d20f836616cb0b7020a8605348c089563bbc0c023356",
+                    "87e40df3f28ab18e12f01e5baa9e76664a6ad2ac0d3d8aa5fd8ec4534676d69e",
                     signature,
                     "/qn /norestart")
                     );
