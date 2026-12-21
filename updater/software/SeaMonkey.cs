@@ -68,33 +68,33 @@ namespace updater.software
         private static Dictionary<string, string> knownChecksums64Bit()
         {
             // These are the checksums for Windows 64-bit installers from
-            // https://archive.seamonkey-project.org/releases/2.53.24/SHA512SUMS.txt
+            // https://archive.seamonkey-project.org/releases/2.53.25/SHA512SUMS.txt
             return new Dictionary<string, string>(24)
             {
-                { "cs", "658875df03bd8ad361e01f4a0e8393f175bee521e2d8f97658a1db769956501d5ba2aaae19f06903701954b6e7b1e9ebaa458afb5e80b8b1325f1ebce68b44d7" },
-                { "de", "a71cf3a53ab9a4328007ad6accc5cc4ddc8f8f945b2d67a8012923e0e1493f1c6b72cd44b41d9eef20f5da70115c9c3d306ef12589142757bc378384f5966d80" },
-                { "el", "73f3a517268f08c4326675acda4a2455cbbd56e39d952a3f898b8db4ef9c19a47cb7cfb1650cae87497187bc59d1d5e67f8c9f887056294a147b03228b6e7ee9" },
-                { "en-GB", "2577115738761ce6a3cc83e74b38fa3b428e3e551971e5f74558063f51ab681bd6fed35f0f2f7ce6dd66d37604245997b2841eda5147c2d23eedd4f776138c2a" },
-                { "en-US", "b9fbd44b7c505f765453d431a4cb9575e6659ba2a87b548148501cb1334e0dff12973275ddc249e6e48d360e6e96499fe0b98c2830da0bc8d58eaace72a8d353" },
-                { "es-AR", "48bbb12d5d4d68b614804de7f49ab9172f8374433601e491fd6dde5e3fbda13a848333735d2337e6309ca31a1330b6d3ef6440d4251243237009cf7afbf05f83" },
-                { "es-ES", "aff275efad99d9f1007210dcf45ce0b8662100f0e228efae3b0cad72d3901b49f2328190024d7fe25a6414b0cdcb205c00633a93e51e0c843cd46c71a5a5256a" },
-                { "fi", "965b867358610fb043ec111c748daf3c97ed61268663f5ad16b8f31638dccea1a439cb77f6572067b053ee585226be929e0c847a61d74008bc5d26adb52ff2d6" },
-                { "fr", "1f06862c73d6f34031b8ab31eba4f19cfcc664c8f7e411e61964a3e208f3c52404315b3c352ba4e7c93bd412f2fc29a241daa775c5443c19eec32e33ccb42a72" },
-                { "hu", "f52e2ff2b5c27aac305e6151b7b5beb8046c5191d4e4fc0f6bbf9f3ebb8a3a14b65b6a8e3db470f879bc4c60becbae0ed40bcfa330b4e82f44e524bb2cbf405b" },
-                { "it", "3c1d1862dc4946b64d15bb4265fd133ca2abbaa65c2e4adce9546fac99bd0d89d16fdde575acc53f58679eac5c778a424d0c705a9272c2f2808662273d4173cc" },
-                { "ja", "59b9a94f4b9c563867c04e7f9fccbec2d86aae84f546fed4e51066fea8fb9865f93982c699493057663e7253010ae8952ce4030892ffb421856fba9df70a5f3e" },
-                { "ka", "5b41aed57aa0698dce8cba542dfe4bb4872ce79fc80b632bcaf2103050d25fb80e3636663f1aeb8615ef3b0957896b3a56d5a505d43c716edc29ad067c7d3b87" },
-                { "nb-NO", "995bc75ab51074762e7f38200de90c1d6b119cc2e47d1a3ad839c9eceff69a02158f110bdd09aec07da99bef4c737e2dd0e91902c41022d65dd816aa52156907" },
-                { "nl", "e57edd892c11745513f465577d9abc9cce03643d3838dcc485d614a9d2b142acfb26467edb26c20c5cbda5443327cf57102100760c857c550e081443307b4078" },
-                { "pl", "9ba07b75ce50cbc0720509164c1fad9883e63222981534f80dc96761c018797e5792fe6c269a5c29738ab691c00c160d28f675e9dba9500759985e36436958ae" },
-                { "pt-BR", "0433c9cccb3654f1eea6a81ea2c97b7d021a8b5b2152c167c5367abaec840c97a6eee82e9fada09b361ca3e3b1579bfa3729d1b362edf1d4b19d630a55aadcc6" },
-                { "pt-PT", "0ddcbcdc5cbbc36f0437b2d2a572865c4365fa30463602a71415fa73a7da86d7e190adaef1cb7e15cb1352dbe8fda62d99bbba270993b7245e75ae6447e221bc" },
-                { "ru", "5c3349eeb8785021ace6959ab15fbe14340d444b066e3fe661286d5cc01fb6eac0c5539861bafe36d25fb3e02e7d8eade107d1619dce15fc68a8d06600563a18" },
-                { "sk", "b64e13407ccf095cd021e45e8d0baaf56061c45d4fb94daca97773bdff0252b93eea847d5ef0749867cb254e4204ee9962c94a26b50b933106a5f1e1aed508e7" },
-                { "sv-SE", "83fddc4e96452bff4dff67a7dd9d5ad6ed0079c433a42db416f93310fdddf6d4a186543318a9ac1c65fdf501408c47d9b40ca3117e132d7a28073fa3919bd04e" },
-                { "tr", "149c2ecb77a9d5026c41e794188155dd3c414d970d0bc3235a72cdb1976e5439d64d5ac2e5d2b193d8233c612cac7926d0946a5cafd62f486dc93cd179ba4d11" },
-                { "zh-CN", "db0318ef0e1cb83836c4514a52904215dd0e959c032a7f73e2a1938f63ca96992476f5b721daf2a935b38417873d35739008e2253a9c5555346d57a28802eb1e" },
-                { "zh-TW", "7d02f8e37ea645a62123f1933d2d506037bf483caa3edc0998b149b7b407ba89a2e801e9016e9c5a571a9275d91be907f1530d97224f491b1c324b0534e0a4bc" }
+                { "cs", "29c5dcf95fa65556beb80f5bd1fd97750a09bc89307db2fdbda1b112291a85ea93c0dfd093e1be72ad67af06deb96d9afc7cdc3f5d293a03cf2a4906c675bd12" },
+                { "de", "baa14ba17914a5f919ecb80dbe7d7049ed1b7b2dd4241d8c6c88d009ebfb9ce1819ccc8dea7f7f75cd9cd6841c57ff93cdf9ca2af3cd4526a453a7e97ad25714" },
+                { "el", "c11e8c3580b9af9f83a4bd46dd86798ccdf655b2bd822182bd7b5a1d34db95828838a54ddd3836f962942e56c6baf8a79d571ca8149ccf5f51a10d589dee4037" },
+                { "en-GB", "754884a7af23ccf37cd52a817dcc20ba9d436f5ce79e2c4185325e25c9f7ac70542bc77b527c7a5065b5d3c02d663167a6fb507414a796e84d1f311a24ddfe73" },
+                { "en-US", "6603a70f2742a0e55301fbb83d18708ceae4b75b6ff489ae87f2d2eba195e08be6c8c8e1cc332293035adf86ddc7bdd91244a0d371257b384b0df45bac18054e" },
+                { "es-AR", "ab12e82e1e154f8345c35aae5199a12d04e43e9c10c79f3dc23cf62e0d436a24fd7e1f985b3f2fc02e39b7a51ab478a05ad42ecf8e4d84b4986f467efae5f8a4" },
+                { "es-ES", "429834fdca9697f8c30ebffae6a24949ec13ca7a6ef65f1659adb9fef2bf14b0dadf25a5e18a10afb04f87ffd1dfa6bfc8b7afab5255d09cf4f94253f1eb437b" },
+                { "fi", "be307d268561b2a3ca6d7ca315b8524cf1e8ecf8eceb89180d25d6f296bd3496cd26fda7aa84ed3a609a8413e68c557f46a614b8f6ff20e770a0fdd1a0bbc250" },
+                { "fr", "619f95413f6d4a4350e66f9e8a9f125536a2e9c43b9ebbc2d59e2832ac51745aad877e34ce54349f62812df6f8d3b93beda3e1fb497f2687659c931f7b9dbc0c" },
+                { "hu", "54c499a1c7c5f37e77e5c2a793ae4a8f7948b5da9f8680840e6b8ea0b024c2a85f6de676793c51e7254bc47d1e049ab681f758b81efdf44218536f2844bd959a" },
+                { "it", "421d6e87dd9684d76287489a1d0ad6fba67db53e2f1b45abeb31ea381c6ce6fdd2c1429f6396d7345a0b1abb8ef5e9478fd546268ca6b96d77bd5ce3a9923294" },
+                { "ja", "c3db103c13b8e5beb17dab2464ad21edd5db2865a86b8f5ae11afd040aff97eb7a532ad5dc31da5a964552c27b8d66bf58959216e367e73662b52df3faf582d6" },
+                { "ka", "23d98f17cb02152bbee5143cd0893daa3ed8c53817bf79f31e782a158cce1363543fdd8cf5d5b7647a0c328c8a06fd45e9d8f89c2d6a4781d726eec6d9bebfc4" },
+                { "nb-NO", "04296aab97d87f932a54e9551fc9ce4d3818f92de684a0ae10e0a818c15a697af1d9fcb8f1d5adc87823da26ead6939676c718034ca536e70327717c3e273bc2" },
+                { "nl", "5ffe65732459d5e445c8e1005dd24b88b88506a91734ef47ed242a119c964655212b5a15ddd97aa31f1e1d007d036add4561e7e2ddd8fe4107e45e63b0d637ac" },
+                { "pl", "31af99231aeee60b4fa544cf05a67570aa295bdc82dbb06ab5f9d77c899a3fa968a5d8040a68b8d943d7699b513c5d66a87d41e7aad585a6d512666f6bf55929" },
+                { "pt-BR", "5cfd0a377fa18f29befe8bb7d39c86e0b9afc95febd13f0871115544edb2a860b36ae755373543917226032509b55e50fcad92a1fab9c7ceffad870dc123d553" },
+                { "pt-PT", "45ad0592fb79b4bcecac632bf5777903c8c0a2583f388b4766975319cb96328ca2288e4acaa515100f77381753df0f5e0006494121ad7417880b6da9645c1578" },
+                { "ru", "f1837421563e105ae9e51660eeb78ea6c54facd089ccf449ade5da5c94f5a2fab2fc3dfb9ed72af4eb6204c04bfd38389fa4e601871239a89e2d844fd2e83d29" },
+                { "sk", "684443132067d6e64bc30c371a8a6b4820d502fa70d61ad985a88173a2e432fd97bd54fc9f36c5959cbac200e22251e2a2ec8477af7e999f40c0ab4d70343c0d" },
+                { "sv-SE", "d7a199641bffc63a207e11ce69479b071f1cd8f1c954b1ea8cd3dd373cdb01fb6b01eaf16d60717a19e9f85d0353c34d4d3e4792905a4614b4957c78518a7b9b" },
+                { "tr", "443c099cdc4cf4441b63aa6bb26dc05d1a7db6a55aa7654196992f426a514c19bf9ea747e615ba3afea20b30d79a8998f1bf764001e5420ad552afeb09064d80" },
+                { "zh-CN", "3167fa9eaea2a0f53a66fe8514d19d0392c6c24d6d2997cefd9c9aca1dae948b0b3bd01a6b9d95c4123838a3225af453430ccbbb1d9ce73380f24b24c615b3c0" },
+                { "zh-TW", "d3bc0a2eab5b100a282ceb421dfc829ca9a2bced8420deb02de18ec6a6563e34344c6ec137a00b820ca4fc74b532aad3c53e6ef7ec3b5f7b9d0b063791b3e4d3" }
             };
         }
 
@@ -117,7 +117,7 @@ namespace updater.software
         /// details about the software.</returns>
         public override AvailableSoftware knownInfo()
         {
-            const string knownVersion = "2.53.24";
+            const string knownVersion = "2.53.25";
             var installer = new InstallInfoExe(
                 "https://archive.seamonkey-project.org/releases/" + knownVersion + "/win64/" + languageCode + "/seamonkey-" + knownVersion + "." + languageCode + ".win64.installer.exe",
                 HashAlgorithm.SHA512,
