@@ -65,19 +65,19 @@ namespace updater.software
         {
             var signature = new Signature(publisherX509, certificateExpiration);
             return new AvailableSoftware("LibreOffice",
-                "26.8.3.1",
+                "26.8.4.1",
                 "^LibreOffice [0-9]+\\.[0-9]+\\.[0-9]\\.[0-9]$",
                 "^LibreOffice [0-9]+\\.[0-9]+\\.[0-9]\\.[0-9]$",
                 new InstallInfoLibO(
-                    "https://download.documentfoundation.org/libreoffice/stable/26.8.3/win/x86/LibreOffice_26.8.3_Win_x86.msi",
+                    "https://download.documentfoundation.org/libreoffice/stable/26.8.4/win/x86/LibreOffice_26.8.4_Win_x86.msi",
                     HashAlgorithm.SHA256,
-                    "8e8ee9b6be9f7314f67254a83b4313648f9785eb89b42a5118fbcbfea61887a0",
+                    "d1a146ef4d07286fa6b59f3844577bae98049a2757fda64943c4d5331a632e04",
                     signature,
                     "/qn /norestart"),
                 new InstallInfoLibO(
-                    "https://download.documentfoundation.org/libreoffice/stable/26.8.3/win/x86_64/LibreOffice_26.8.3_Win_x86-64.msi",
+                    "https://download.documentfoundation.org/libreoffice/stable/26.8.4/win/x86_64/LibreOffice_26.8.4_Win_x86-64.msi",
                     HashAlgorithm.SHA256,
-                    "0e6918c273eabbdbbd800ee0dacbbf130a14c13c2e4cec861b06dd59e015bf94",
+                    "ee44cbdb322e78eb730ccc4f6a3363443f71918b8ac7970dd3297a44da4588db",
                     signature,
                     "/qn /norestart")
                     );

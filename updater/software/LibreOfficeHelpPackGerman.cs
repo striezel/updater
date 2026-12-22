@@ -65,19 +65,19 @@ namespace updater.software
         {
             var signature = new Signature(publisherX509, certificateExpiration);
             return new AvailableSoftware("LibreOffice Help Pack German",
-                "26.8.3.1",
+                "26.8.4.1",
                 "^LibreOffice [0-9]+\\.[0-9]+ Help Pack( \\(German\\)|: German)$",
                 "^LibreOffice [0-9]+\\.[0-9]+ Help Pack( \\(German\\)|: German)$",
                 new InstallInfoLibO(
-                    "https://download.documentfoundation.org/libreoffice/stable/26.8.3/win/x86/LibreOffice_26.8.3_Win_x86_helppack_de.msi",
+                    "https://download.documentfoundation.org/libreoffice/stable/26.8.4/win/x86/LibreOffice_26.8.4_Win_x86_helppack_de.msi",
                     HashAlgorithm.SHA256,
-                    "be00bfc4b66a36d3379302d9890e8c94f1ee611c2052d1eaeb7630145e342ca6",
+                    "9f5548a645b4529de03783180771d2845651588cf6de03239da43925e5fd1450",
                     signature,
                     "/qn /norestart"),
                 new InstallInfoLibO(
-                    "https://download.documentfoundation.org/libreoffice/stable/26.8.3/win/x86_64/LibreOffice_26.8.3_Win_x86-64_helppack_de.msi",
+                    "https://download.documentfoundation.org/libreoffice/stable/26.8.4/win/x86_64/LibreOffice_26.8.4_Win_x86-64_helppack_de.msi",
                     HashAlgorithm.SHA256,
-                    "35a05cc880588d15edd797a9e4a2a38d3c65208ca88846dba2eff24e299f8f8a",
+                    "19a506e2ef5113e188c50123099724985e52c27e4cedc425e0383b50758befe5",
                     signature,
                     "/qn /norestart")
                     );
