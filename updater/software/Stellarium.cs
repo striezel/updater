@@ -72,13 +72,13 @@ namespace updater.software
             }
             var signature = new Signature(publisherX509, certificateExpiration);
             var installer = new InstallInfoExe(
-                "https://github.com/Stellarium/stellarium/releases/download/v26.3/stellarium-26.3-qt6-win64.exe",
+                "https://github.com/Stellarium/stellarium/releases/download/v26.4/stellarium-26.4-qt6-win64.exe",
                 HashAlgorithm.SHA256,
-                "06d0444e02bca3ad9703e08a641270576c1df581088eb3e7549870887e039cd8",
+                "b661d186240e343a458c3ab438a96677cf99544aa94355b2dfa59fe76f906686",
                 signature,
                 "/VERYSILENT /ALLUSERS /NORESTART");
             return new AvailableSoftware("Stellarium",
-                "26.3",
+                "26.4",
                 "^Stellarium [0-9]+\\.[0-9]+$",
                 "^Stellarium [0-9]+\\.[0-9]+$",
                 installer,
