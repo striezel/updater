@@ -52,19 +52,19 @@ namespace updater.software
         public override AvailableSoftware knownInfo()
         {
             return new AvailableSoftware("7-Zip",
-                "26.06",
+                "26.07",
                 "^7\\-Zip [0-9]+\\.[0-9]{2}$",
                 "^7\\-Zip [0-9]+\\.[0-9]{2} \\(x64\\)$",
                 new InstallInfoExe(
-                    "https://www.7-zip.org/a/7z2606.exe",
+                    "https://www.7-zip.org/a/7z2607.exe",
                     HashAlgorithm.SHA256,
-                    "5e38f80c3752de43887e7a99ad10668c14bf64dcc929a636510b54616ea7dec7",
+                    "7c6d5ef34280b52054b140a7879556bb355e409ca78614f5f93069b2bfe73506",
                     Signature.None,
                     "/S"),
                 new InstallInfoExe(
-                    "https://www.7-zip.org/a/7z2606-x64.exe",
+                    "https://www.7-zip.org/a/7z2607-x64.exe",
                     HashAlgorithm.SHA256,
-                    "9b697f65ecc2d9b0152f5ee96d72dde522a7827690349d9307935dacf40f42ec",
+                    "8e060d5a418d7f546bfe731676c8eccf7955f529f17b15a33bf4059200c37e49",
                     Signature.None,
                     "/S")
                 );
