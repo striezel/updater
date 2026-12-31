@@ -52,15 +52,15 @@ namespace updater.software
         public override AvailableSoftware knownInfo()
         {
             InstallInfo info = new InstallInfoExe(
-                "https://www.doxygen.nl/files/doxygen-1.18.0-setup.exe",
+                "https://www.doxygen.nl/files/doxygen-1.19.0-setup.exe",
                 HashAlgorithm.SHA256,
-                "d322c96ec74547bf6e77e9c538537540ccfd4ada06f1b05df06e713f668cf3c7",
+                "2f85d0295d30400e7d347c1f6f1ba3f3b9730c79195a8c42a890456f332c5933",
                 Signature.None,
                 "/VERYSILENT /NORESTART"
                 );
 
             return new AvailableSoftware("Doxygen",
-                "1.18.0",
+                "1.19.0",
                 "^doxygen [0-9]+\\.[0-9]+\\.[0-9]+$",
                 "^doxygen [0-9]+\\.[0-9]+\\.[0-9]+$",
                 info,
