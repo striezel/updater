@@ -1,6 +1,6 @@
 ﻿/*
     This file is part of the updater command line interface.
-    Copyright (C) 2017, 2018, 2019, 2021 - 2026  Dirk Stolle
+    Copyright (C) 2017, 2018, 2019, 2021 - 2027  Dirk Stolle
 
     This program is free software: you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
@@ -77,11 +77,11 @@ namespace updater.software
             }
 
             var signature = new Signature(publisherX509, certificateExpiration);
-            const string knownVersion = "9.21.0";
+            const string knownVersion = "9.22.0";
             InstallInfo info64 = new InstallInfoMsi(
                 "https://download.calibre-ebook.com/" + knownVersion + "/calibre-64bit-" + knownVersion + ".msi",
                 HashAlgorithm.SHA256,
-                "7cf0b104dc427adebd89284b6d3324da687be29a14a956ec734c14557d9d682c",
+                "1775dda3d82d04f4280cc71d8b40cc4a1904ed879d6bb654c88d896e7e55bdf6",
                 signature,
                 "/qn /norestart"
                 );
